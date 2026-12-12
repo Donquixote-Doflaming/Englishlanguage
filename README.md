@@ -2,5 +2,3 @@
 
 last update:
 03.38 pm-------10/12/2026
-
-link:https://donquixote-doflaming.github.io/Englishlanguage/
